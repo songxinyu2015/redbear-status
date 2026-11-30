@@ -9,15 +9,21 @@
  "web_ok": true,
  "lingqi_logged_in": true,
  "selftest_ok": true,
- "disk_free_gb": 231.0,
+ "disk_free_gb": 230.6,
  "doing": [
-  "20261130-智能营销-3条-1827.json（脚本1 完成，脚本2 失败，脚本3 完成）"
+  "20261130-智能营销-3条-1833.json（脚本1 待开始，脚本2 待开始，脚本3 待开始）"
  ],
  "recent": [
   {
-   "batch": "20261130-智能营销-3条-1827.json",
+   "batch": "20261130-智能营销-3条-1833.json",
    "status": "运行中",
-   "start": "11-30 18:34:59"
+   "start": "11-30 18:46:02"
+  },
+  {
+   "batch": "20261130-智能营销-3条-1827.json",
+   "status": "完成",
+   "start": "11-30 18:34:59",
+   "end": "18:46:00"
   },
   {
    "batch": "20261130-非标-1条-1802-180208.json",
@@ -54,12 +60,6 @@
    "status": "完成",
    "start": "11-27 10:06:15",
    "end": "10:12:37"
-  },
-  {
-   "batch": "20261126-非标-4条-1859.json",
-   "status": "完成",
-   "start": "11-26 19:19:44",
-   "end": "19:23:21"
   }
  ],
  "problems": [
@@ -97,5 +97,5 @@
    "detail": "灵启页面没加载好：自动刷新灵启页面后再试\nTraceback (most recent call last):\nFile \"/data/app-repo/rbflow/__main__.py\", line 96, in process\nrun.run()\nFile \"/data/app-repo/rbflow/pipeline.py\", line 193, in run\nself.lq.check_login()\nFile \"/data/app-repo/rbflow/lingqi.py\", line 249, in check_login\nreturn self._raw_check()  # 云端没有 Safari，登录过期由管理员在 /lingqi-login 处理\n^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi.py\", line 179, in _raw_check\nresp = self._svc.call(\"/check_login\", {}, timeout=30)\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi_service.py\", line 27, in call\nreturn self._call_once(path, data, timeout, binary)\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi_service.py\", line 48, in _call_once\nraise RuntimeError(\"灵启服务：\" + redact(reason)) from None\nRuntimeError: 灵启服务：Page.evaluate: Error: NOT_LOADED\nat __api (eval at evaluate (:370:30), <anonymous>:5:19)\nat eval (eval at evaluate (:370:30), <anonymous>:12:21)\nat UtilityScript.evaluate (<anonymous>:377:18)\nat UtilityScript.<anonymous> (<anonymous>:1:44)"
   }
  ],
- "reported_at": "2026-11-30 18:45:36"
+ "reported_at": "2026-11-30 18:46:39"
 }
