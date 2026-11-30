@@ -13,6 +13,12 @@
  "doing": [],
  "recent": [
   {
+   "batch": "20261130-智能客服-1条-1707.json",
+   "status": "出错",
+   "start": "11-30 17:08:07",
+   "error": "灵启页面没加载好：自动刷新灵启页面后再试"
+  },
+  {
    "batch": "20261127-智能营销-4条-1507.json",
    "status": "完成",
    "start": "11-27 15:29:36",
@@ -53,15 +59,20 @@
    "status": "完成",
    "start": "11-25 16:37:32",
    "end": "16:56:58"
-  },
-  {
-   "batch": "20261124-非标-3条-1431.json",
-   "status": "完成",
-   "start": "11-24 14:39:59",
-   "end": "14:51:56"
   }
  ],
  "problems": [
+  {
+   "file": "20261130-智能客服-1条-1707.json.问题.txt",
+   "at": "11-30 17:08",
+   "first": "灵启页面没加载好：自动刷新灵启页面后再试",
+   "last": "at async <anonymous>:396:30",
+   "where": [
+    "File \"/data/app-repo/rbflow/lingqi_service.py\", line 27, in call",
+    "File \"/data/app-repo/rbflow/lingqi_service.py\", line 48, in _call_once"
+   ],
+   "detail": "灵启页面没加载好：自动刷新灵启页面后再试\nTraceback (most recent call last):\nFile \"/data/app-repo/rbflow/__main__.py\", line 96, in process\nrun.run()\nFile \"/data/app-repo/rbflow/pipeline.py\", line 193, in run\nself.lq.check_login()\nFile \"/data/app-repo/rbflow/lingqi.py\", line 249, in check_login\nreturn self._raw_check()  # 云端没有 Safari，登录过期由管理员在 /lingqi-login 处理\n^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi.py\", line 179, in _raw_check\nresp = self._svc.call(\"/check_login\", {}, timeout=30)\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi_service.py\", line 27, in call\nreturn self._call_once(path, data, timeout, binary)\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi_service.py\", line 48, in _call_once\nraise RuntimeError(\"灵启服务：\" + redact(reason)) from None\nRuntimeError: 灵启服务：Page.evaluate: Error: NO_FN:http\nat __api (eval at evaluate (:370:30), <anonymous>:10:9)\nat async eval (eval at evaluate (:370:30), <anonymous>:12:15)\nat async <anonymous>:396:30"
+  },
   {
    "file": "20261123-智能营销-4条-1808.json.问题-已重试.txt",
    "at": "11-24 10:24",
@@ -83,18 +94,7 @@
     "File \"/data/app-repo/rbflow/lingqi.py\", line 181, in _raw_check"
    ],
    "detail": "灵启登录/权限需要人工：请打开灵启登录页扫码\nTraceback (most recent call last):\nFile \"/data/app-repo/rbflow/__main__.py\", line 96, in process\nrun.run()\nFile \"/data/app-repo/rbflow/pipeline.py\", line 193, in run\nself.lq.check_login()\nFile \"/data/app-repo/rbflow/lingqi.py\", line 249, in check_login\nreturn self._raw_check()  # 云端没有 Safari，登录过期由管理员在 /lingqi-login 处理\n^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi.py\", line 181, in _raw_check\nraise LingqiError(\"灵启未登录或无权限：\" + json.dumps(resp, ensure_ascii=False)[:300])\nrbflow.lingqi.LingqiError: 灵启未登录或无权限：{\"error\": null, \"errorCode\": \"38dde156e64140809a60c80b0af52e82\", \"httpStatus\": 401, \"data\": null, \"exData\": null, \"message\": \"未登录,请登录后操作\", \"code\": 401, \"success\": false, \"serviceTime\": 1795429546179}"
-  },
-  {
-   "file": "20261123-智能营销-4条-1808.json.问题-已重试-已重试-已重试.txt",
-   "at": "11-23 18:21",
-   "first": "灵启登录/权限需要人工：请打开灵启登录页扫码",
-   "last": "rbflow.lingqi.LingqiError: 灵启未登录或无权限：{\"error\": null, \"errorCode\": \"75f0694844414fab877e6c3856698f97\", \"httpStatus\": 401, \"data\": null, \"exData\": null, \"message\": \"未登录,请登录后操作\", \"code\": 401, \"success\": false, \"serviceTime\": 1795429282556}",
-   "where": [
-    "File \"/data/app-repo/rbflow/lingqi.py\", line 249, in check_login",
-    "File \"/data/app-repo/rbflow/lingqi.py\", line 181, in _raw_check"
-   ],
-   "detail": "灵启登录/权限需要人工：请打开灵启登录页扫码\nTraceback (most recent call last):\nFile \"/data/app-repo/rbflow/__main__.py\", line 96, in process\nrun.run()\nFile \"/data/app-repo/rbflow/pipeline.py\", line 193, in run\nself.lq.check_login()\nFile \"/data/app-repo/rbflow/lingqi.py\", line 249, in check_login\nreturn self._raw_check()  # 云端没有 Safari，登录过期由管理员在 /lingqi-login 处理\n^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi.py\", line 181, in _raw_check\nraise LingqiError(\"灵启未登录或无权限：\" + json.dumps(resp, ensure_ascii=False)[:300])\nrbflow.lingqi.LingqiError: 灵启未登录或无权限：{\"error\": null, \"errorCode\": \"75f0694844414fab877e6c3856698f97\", \"httpStatus\": 401, \"data\": null, \"exData\": null, \"message\": \"未登录,请登录后操作\", \"code\": 401, \"success\": false, \"serviceTime\": 1795429282556}"
   }
  ],
- "reported_at": "2026-11-30 17:07:15"
+ "reported_at": "2026-11-30 17:08:18"
 }
