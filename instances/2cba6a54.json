@@ -9,15 +9,21 @@
  "web_ok": true,
  "lingqi_logged_in": true,
  "selftest_ok": true,
- "disk_free_gb": 228.5,
+ "disk_free_gb": 228.3,
  "doing": [
-  "20261201-智能客服-1条-1817.json（脚本1 完成）"
+  "20261201-智能营销-1条-1829.json（脚本1 待开始）"
  ],
  "recent": [
   {
-   "batch": "20261201-智能客服-1条-1817.json",
+   "batch": "20261201-智能营销-1条-1829.json",
    "status": "运行中",
-   "start": "12-01 18:27:31"
+   "start": "12-01 18:38:39"
+  },
+  {
+   "batch": "20261201-智能客服-1条-1817.json",
+   "status": "完成",
+   "start": "12-01 18:27:31",
+   "end": "18:38:36"
   },
   {
    "batch": "20261201-智能营销-1条-1814.json",
@@ -54,12 +60,6 @@
    "status": "完成",
    "start": "11-30 18:26:53",
    "end": "18:34:57"
-  },
-  {
-   "batch": "20261130-智能客服-1条-1707.json",
-   "status": "完成",
-   "start": "11-30 17:42:47",
-   "end": "17:51:27"
   }
  ],
  "problems": [
@@ -97,5 +97,5 @@
    "detail": "灵启页面没加载好：自动刷新灵启页面后再试\nTraceback (most recent call last):\nFile \"/data/app-repo/rbflow/__main__.py\", line 96, in process\nrun.run()\nFile \"/data/app-repo/rbflow/pipeline.py\", line 193, in run\nself.lq.check_login()\nFile \"/data/app-repo/rbflow/lingqi.py\", line 249, in check_login\nreturn self._raw_check()  # 云端没有 Safari，登录过期由管理员在 /lingqi-login 处理\n^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi.py\", line 179, in _raw_check\nresp = self._svc.call(\"/check_login\", {}, timeout=30)\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi_service.py\", line 27, in call\nreturn self._call_once(path, data, timeout, binary)\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi_service.py\", line 48, in _call_once\nraise RuntimeError(\"灵启服务：\" + redact(reason)) from None\nRuntimeError: 灵启服务：Page.evaluate: Error: NOT_LOADED\nat __api (eval at evaluate (:370:30), <anonymous>:5:19)\nat eval (eval at evaluate (:370:30), <anonymous>:12:21)\nat UtilityScript.evaluate (<anonymous>:377:18)\nat UtilityScript.<anonymous> (<anonymous>:1:44)"
   }
  ],
- "reported_at": "2026-12-01 18:38:26"
+ "reported_at": "2026-12-01 18:39:31"
 }
