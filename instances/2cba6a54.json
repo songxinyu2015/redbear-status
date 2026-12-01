@@ -5,13 +5,20 @@
  "version": "1907ffc9",
  "update_available": false,
  "update_error": "",
- "update_checked_at": 1796119878.7877848,
+ "update_checked_at": 1796120007.2804265,
  "web_ok": true,
  "lingqi_logged_in": true,
  "selftest_ok": true,
  "disk_free_gb": 229.1,
- "doing": [],
+ "doing": [
+  "20261201-智能营销-1条-1814.json（脚本1 待开始）"
+ ],
  "recent": [
+  {
+   "batch": "20261201-智能营销-1条-1814.json",
+   "status": "运行中",
+   "start": "12-01 18:14:11"
+  },
   {
    "batch": "20261201-智能客服-1条-1753.json",
    "status": "完成",
@@ -53,12 +60,6 @@
    "status": "完成",
    "start": "11-27 15:29:36",
    "end": "15:43:38"
-  },
-  {
-   "batch": "20261127-非标-6条-1110.json",
-   "status": "完成",
-   "start": "11-27 12:03:45",
-   "end": "12:20:21"
   }
  ],
  "problems": [
@@ -96,5 +97,5 @@
    "detail": "灵启页面没加载好：自动刷新灵启页面后再试\nTraceback (most recent call last):\nFile \"/data/app-repo/rbflow/__main__.py\", line 96, in process\nrun.run()\nFile \"/data/app-repo/rbflow/pipeline.py\", line 193, in run\nself.lq.check_login()\nFile \"/data/app-repo/rbflow/lingqi.py\", line 249, in check_login\nreturn self._raw_check()  # 云端没有 Safari，登录过期由管理员在 /lingqi-login 处理\n^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi.py\", line 179, in _raw_check\nresp = self._svc.call(\"/check_login\", {}, timeout=30)\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi_service.py\", line 27, in call\nreturn self._call_once(path, data, timeout, binary)\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi_service.py\", line 48, in _call_once\nraise RuntimeError(\"灵启服务：\" + redact(reason)) from None\nRuntimeError: 灵启服务：Page.evaluate: Error: NOT_LOADED\nat __api (eval at evaluate (:370:30), <anonymous>:5:19)\nat eval (eval at evaluate (:370:30), <anonymous>:12:21)\nat UtilityScript.evaluate (<anonymous>:377:18)\nat UtilityScript.<anonymous> (<anonymous>:1:44)"
   }
  ],
- "reported_at": "2026-12-01 18:12:22"
+ "reported_at": "2026-12-01 18:14:31"
 }
