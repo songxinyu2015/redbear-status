@@ -13,16 +13,16 @@
  "doing": [],
  "recent": [
   {
+   "batch": "20261203-智能客服-1条-1729.json",
+   "status": "完成",
+   "start": "12-03 17:45:17",
+   "end": "17:45:26"
+  },
+  {
    "batch": "20261203-智能营销-1条-1722.json",
    "status": "完成",
    "start": "12-03 17:43:31",
    "end": "17:43:38"
-  },
-  {
-   "batch": "20261203-智能客服-1条-1729.json",
-   "status": "出错",
-   "start": "12-03 17:33:45",
-   "error": "未知错误：点顶部「一键修复」；还不行把这一批的 问题.txt 发给 Claude"
   },
   {
    "batch": "20261202-智能营销-2条-1750.json",
@@ -63,7 +63,7 @@
  ],
  "problems": [
   {
-   "file": "20261203-智能客服-1条-1729.json.问题.txt",
+   "file": "20261203-智能客服-1条-1729.json.问题-已重试.txt",
    "at": "12-03 17:43",
    "first": "未知错误：点顶部「一键修复」；还不行把这一批的 问题.txt 发给 Claude",
    "last": "rbflow.lingqi.LingqiError: 查询任务失败：{\"error\": \"Acceptable representations: [application/json, application/yaml].\", \"errorCode\": \"7e5646c0a09b4ca391e9c0226b80cb30\", \"httpStatus\": 406, \"data\": null, \"exData\": null, \"message\": \"系统异常，请刷新后重试\", \"code\": 9999, \"success\": false, \"serviceTime\": 1796291011025}",
@@ -96,5 +96,5 @@
    "detail": "灵启页面没加载好：自动刷新灵启页面后再试\nTraceback (most recent call last):\nFile \"/data/app-repo/rbflow/__main__.py\", line 96, in process\nrun.run()\nFile \"/data/app-repo/rbflow/pipeline.py\", line 193, in run\nself.lq.check_login()\nFile \"/data/app-repo/rbflow/lingqi.py\", line 249, in check_login\nreturn self._raw_check()  # 云端没有 Safari，登录过期由管理员在 /lingqi-login 处理\n^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi.py\", line 179, in _raw_check\nresp = self._svc.call(\"/check_login\", {}, timeout=30)\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi_service.py\", line 27, in call\nreturn self._call_once(path, data, timeout, binary)\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi_service.py\", line 48, in _call_once\nraise RuntimeError(\"灵启服务：\" + redact(reason)) from None\nRuntimeError: 灵启服务：Page.evaluate: Error: NO_FN:http\nat __api (eval at evaluate (:370:30), <anonymous>:10:9)\nat async eval (eval at evaluate (:370:30), <anonymous>:12:15)\nat async <anonymous>:396:30"
   }
  ],
- "reported_at": "2026-12-03 17:44:37"
+ "reported_at": "2026-12-03 17:45:41"
 }
