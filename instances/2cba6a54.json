@@ -5,13 +5,13 @@
  "version": "1907ffc9",
  "update_available": false,
  "update_error": "",
- "update_checked_at": 1796294641.075718,
+ "update_checked_at": 1796294771.9615843,
  "web_ok": true,
  "lingqi_logged_in": true,
  "selftest_ok": false,
  "disk_free_gb": 206.6,
  "doing": [
-  "20261203-智能营销-1条-1722.json（脚本1 生成中 4分钟[灵启已提交]）"
+  "20261203-智能营销-1条-1722.json（脚本1 生成中 5分钟[灵启已提交]）"
  ],
  "recent": [
   {
@@ -91,5 +91,5 @@
    "detail": "未知错误：点顶部「一键修复」；还不行把这一批的 问题.txt 发给 Claude\nTraceback (most recent call last):\nFile \"/data/app-repo/rbflow/__main__.py\", line 96, in process\nrun.run()\nFile \"/data/app-repo/rbflow/pipeline.py\", line 211, in run\nself.poll_all()\nFile \"/data/app-repo/rbflow/pipeline.py\", line 454, in poll_all\ntasks = self.lq.tasks(50)\n^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi.py\", line 358, in tasks\nraise LingqiError(\"查询任务失败：\" + json.dumps(resp, ensure_ascii=False)[:300])\nrbflow.lingqi.LingqiError: 查询任务失败：{\"error\": \"Acceptable representations: [application/json, application/yaml].\", \"errorCode\": \"7e5646c0a09b4ca391e9c0226b80cb30\", \"httpStatus\": 406, \"data\": null, \"exData\": null, \"message\": \"系统异常，请刷新后重试\", \"code\": 9999, \"success\": false, \"serviceTime\": 1796291011025}"
   }
  ],
- "reported_at": "2026-12-03 18:46:10"
+ "reported_at": "2026-12-03 18:47:17"
 }
