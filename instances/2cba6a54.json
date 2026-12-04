@@ -5,13 +5,19 @@
  "version": "1907ffc9",
  "update_available": false,
  "update_error": "连不上 GitHub（网络问题），稍后会自动再试",
- "update_checked_at": 1796381372.703346,
+ "update_checked_at": 1796382000.2695224,
  "web_ok": true,
- "lingqi_logged_in": true,
+ "lingqi_logged_in": false,
  "selftest_ok": null,
- "disk_free_gb": 206.0,
+ "disk_free_gb": 205.7,
  "doing": [],
  "recent": [
+  {
+   "batch": "20261204-智能客服-1条-1859.json",
+   "status": "出错",
+   "start": "12-04 19:01:32",
+   "error": "未知错误：点顶部「一键修复」；还不行把这一批的 问题.txt 发给 Claude"
+  },
   {
    "batch": "20261204-智能营销-1条-1545.json",
    "status": "完成",
@@ -53,42 +59,42 @@
    "status": "完成",
    "start": "12-02 17:52:33",
    "end": "18:02:44"
-  },
-  {
-   "batch": "20261202-非标-2条-1721.json",
-   "status": "完成",
-   "start": "12-02 17:38:06",
-   "end": "17:49:31"
   }
  ],
  "problems": [
   {
-   "file": "20261203-智能营销-1条-1722.json.问题-已重试.txt",
-   "at": "12-04 10:47",
+   "file": "20261204-智能客服-1条-1859.json.问题.txt",
+   "at": "12-04 19:01",
    "first": "未知错误：点顶部「一键修复」；还不行把这一批的 问题.txt 发给 Claude",
-   "last": "File \"/usr/local/lib/python3.11/ssl.py\", line",
+   "last": "RuntimeError: 灵启服务：灵启页面尚未就绪，请打开灵启登录页",
    "where": [
-    "File \"/usr/local/lib/python3.11/ssl.py\", line 517, in wrap_socket",
-    "File \"/usr/local/lib/python3.11/ssl.py\", line"
+    "File \"/data/app-repo/rbflow/lingqi_service.py\", line 27, in call",
+    "File \"/data/app-repo/rbflow/lingqi_service.py\", line 48, in _call_once"
    ],
-   "detail": "未知错误：点顶部「一键修复」；还不行把这一批的 问题.txt 发给 Claude\nTraceback (most recent call last):\nFile \"/usr/local/lib/python3.11/urllib/request.py\", line 1361, in do_open\nh.request(req.get_method(), req.selector, req.data, headers,\nFile \"/usr/local/lib/python3.11/http/client.py\", line 1351, in request\nself._send_request(method, url, body, headers, encode_chunked)\nFile \"/usr/local/lib/python3.11/http/client.py\", line 1397, in _send_request\nself.endheaders(body, encode_chunked=encode_chunked)\nFile \"/usr/local/lib/python3.11/http/client.py\", line 1346, in endheaders\nself._send_output(message_body, encode_chunked=encode_chunked)\nFile \"/usr/local/lib/python3.11/http/client.py\", line 1106, in _send_output\nself.send(msg)\nFile \"/usr/local/lib/python3.11/http/client.py\", line 1044, in send\nself.connect()\nFile \"/usr/local/lib/python3.11/http/client.py\", line 1523, in connect\nself.sock = self._context.wrap_socket(self.sock,\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/usr/local/lib/python3.11/ssl.py\", line 517, in wrap_socket\nreturn self.sslsocket_class._create(\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/usr/local/lib/python3.11/ssl.py\", line"
+   "detail": "未知错误：点顶部「一键修复」；还不行把这一批的 问题.txt 发给 Claude\nTraceback (most recent call last):\nFile \"/data/app-repo/rbflow/__main__.py\", line 96, in process\nrun.run()\nFile \"/data/app-repo/rbflow/pipeline.py\", line 198, in run\nself.lq.check_login()\nFile \"/data/app-repo/rbflow/lingqi.py\", line 249, in check_login\nreturn self._raw_check()  # 云端没有 Safari，登录过期由管理员在 /lingqi-login 处理\n^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi.py\", line 179, in _raw_check\nresp = self._svc.call(\"/check_login\", {}, timeout=30)\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi_service.py\", line 27, in call\nreturn self._call_once(path, data, timeout, binary)\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi_service.py\", line 48, in _call_once\nraise RuntimeError(\"灵启服务：\" + redact(reason)) from None\nRuntimeError: 灵启服务：灵启页面尚未就绪，请打开灵启登录页"
   },
   {
-   "file": "20261203-非标-1条-1834.json.问题.txt",
-   "at": "12-03 19:06",
-   "first": "[脚本1] 第10个镜头是产品段，至少要 @ 一张真实参考图",
-   "last": "[脚本1] 第10个镜头是产品段，至少要 @ 一张真实参考图",
-   "where": [],
-   "detail": "[脚本1] 第10个镜头是产品段，至少要 @ 一张真实参考图"
+   "file": "20261204-智能客服-1条-1859.json.问题-已重试.txt",
+   "at": "12-04 19:01",
+   "first": "未知错误：点顶部「一键修复」；还不行把这一批的 问题.txt 发给 Claude",
+   "last": "RuntimeError: 灵启服务：灵启页面尚未就绪，请打开灵启登录页",
+   "where": [
+    "File \"/data/app-repo/rbflow/lingqi_service.py\", line 27, in call",
+    "File \"/data/app-repo/rbflow/lingqi_service.py\", line 48, in _call_once"
+   ],
+   "detail": "未知错误：点顶部「一键修复」；还不行把这一批的 问题.txt 发给 Claude\nTraceback (most recent call last):\nFile \"/data/app-repo/rbflow/__main__.py\", line 96, in process\nrun.run()\nFile \"/data/app-repo/rbflow/pipeline.py\", line 198, in run\nself.lq.check_login()\nFile \"/data/app-repo/rbflow/lingqi.py\", line 249, in check_login\nreturn self._raw_check()  # 云端没有 Safari，登录过期由管理员在 /lingqi-login 处理\n^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi.py\", line 179, in _raw_check\nresp = self._svc.call(\"/check_login\", {}, timeout=30)\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi_service.py\", line 27, in call\nreturn self._call_once(path, data, timeout, binary)\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi_service.py\", line 48, in _call_once\nraise RuntimeError(\"灵启服务：\" + redact(reason)) from None\nRuntimeError: 灵启服务：灵启页面尚未就绪，请打开灵启登录页"
   },
   {
-   "file": "20261203-智能营销-1条-1722.json.问题-已重试-已重试.txt",
-   "at": "12-03 18:08",
-   "first": "[脚本1] 镜头太少：按现在的配音时长，只有 3 个镜头段会被拆成 3 段生成（灵启额度 ×3）。把镜头写到 6–9 个（一个痛点 2 镜、产品 2–3 镜、结果 2 镜），大约每 5–8 秒一个镜头，让每一段都在 30 秒以内自然断开",
-   "last": "[脚本1] 镜头太少：按现在的配音时长，只有 3 个镜头段会被拆成 3 段生成（灵启额度 ×3）。把镜头写到 6–9 个（一个痛点 2 镜、产品 2–3 镜、结果 2 镜），大约每 5–8 秒一个镜头，让每一段都在 30 秒以内自然断开",
-   "where": [],
-   "detail": "[脚本1] 镜头太少：按现在的配音时长，只有 3 个镜头段会被拆成 3 段生成（灵启额度 ×3）。把镜头写到 6–9 个（一个痛点 2 镜、产品 2–3 镜、结果 2 镜），大约每 5–8 秒一个镜头，让每一段都在 30 秒以内自然断开"
+   "file": "20261204-智能客服-1条-1859.json.问题-已重试-已重试.txt",
+   "at": "12-04 19:01",
+   "first": "未知错误：点顶部「一键修复」；还不行把这一批的 问题.txt 发给 Claude",
+   "last": "RuntimeError: 灵启服务：灵启页面尚未就绪，请打开灵启登录页",
+   "where": [
+    "File \"/data/app-repo/rbflow/lingqi_service.py\", line 27, in call",
+    "File \"/data/app-repo/rbflow/lingqi_service.py\", line 48, in _call_once"
+   ],
+   "detail": "未知错误：点顶部「一键修复」；还不行把这一批的 问题.txt 发给 Claude\nTraceback (most recent call last):\nFile \"/data/app-repo/rbflow/__main__.py\", line 96, in process\nrun.run()\nFile \"/data/app-repo/rbflow/pipeline.py\", line 198, in run\nself.lq.check_login()\nFile \"/data/app-repo/rbflow/lingqi.py\", line 249, in check_login\nreturn self._raw_check()  # 云端没有 Safari，登录过期由管理员在 /lingqi-login 处理\n^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi.py\", line 179, in _raw_check\nresp = self._svc.call(\"/check_login\", {}, timeout=30)\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi_service.py\", line 27, in call\nreturn self._call_once(path, data, timeout, binary)\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi_service.py\", line 48, in _call_once\nraise RuntimeError(\"灵启服务：\" + redact(reason)) from None\nRuntimeError: 灵启服务：灵启页面尚未就绪，请打开灵启登录页"
   }
  ],
- "reported_at": "2026-12-04 18:50:18"
+ "reported_at": "2026-12-04 19:01:48"
 }
