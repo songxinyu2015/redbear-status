@@ -5,7 +5,7 @@
  "version": "1907ffc9",
  "update_available": false,
  "update_error": "",
- "update_checked_at": 1796371935.5314114,
+ "update_checked_at": 1796372062.7519548,
  "web_ok": true,
  "lingqi_logged_in": true,
  "selftest_ok": null,
@@ -90,5 +90,5 @@
    "detail": "[脚本1] 镜头太少：按现在的配音时长，只有 3 个镜头段会被拆成 3 段生成（灵启额度 ×3）。把镜头写到 6–9 个（一个痛点 2 镜、产品 2–3 镜、结果 2 镜），大约每 5–8 秒一个镜头，让每一段都在 30 秒以内自然断开"
   }
  ],
- "reported_at": "2026-12-04 16:12:38"
+ "reported_at": "2026-12-04 16:14:46"
 }
