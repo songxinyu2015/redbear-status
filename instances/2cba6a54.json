@@ -6,18 +6,18 @@
  "update_available": false,
  "update_error": "",
  "update_checked_at": 1796353645.9268172,
- "web_ok": false,
- "lingqi_logged_in": null,
+ "web_ok": true,
+ "lingqi_logged_in": true,
  "selftest_ok": false,
- "disk_free_gb": 208.7,
+ "disk_free_gb": 208.6,
  "doing": [
-  "20261203-智能营销-1条-1722.json（脚本1 生成中 5分钟[灵启已提交/已提交/已提交]）"
+  "20261203-智能营销-1条-1722.json（脚本1 完成）"
  ],
  "recent": [
   {
    "batch": "20261203-智能营销-1条-1722.json",
    "status": "运行中",
-   "start": "12-04 11:02:32"
+   "start": "12-04 11:08:25"
   },
   {
    "batch": "20261203-非标-1条-1834.json",
@@ -91,5 +91,5 @@
    "detail": "[脚本1] 镜头太少：按现在的配音时长，只有 3 个镜头段会被拆成 3 段生成（灵启额度 ×3）。把镜头写到 6–9 个（一个痛点 2 镜、产品 2–3 镜、结果 2 镜），大约每 5–8 秒一个镜头，让每一段都在 30 秒以内自然断开"
   }
  ],
- "reported_at": "2026-12-04 11:07:54"
+ "reported_at": "2026-12-04 11:08:57"
 }
