@@ -5,25 +5,25 @@
  "version": "1907ffc9",
  "update_available": false,
  "update_error": "",
- "update_checked_at": 1796352313.062997,
+ "update_checked_at": 1796352467.48995,
  "web_ok": true,
  "lingqi_logged_in": true,
  "selftest_ok": false,
  "disk_free_gb": 209.3,
  "doing": [
-  "20261203-智能营销-1条-1722.json（脚本1 生成中 10分钟[灵启生成中]）"
+  "20261203-非标-1条-1834.json（脚本1 待开始）"
  ],
  "recent": [
   {
-   "batch": "20261203-智能营销-1条-1722.json",
+   "batch": "20261203-非标-1条-1834.json",
    "status": "运行中",
-   "start": "12-04 10:34:24"
+   "start": "12-04 10:47:39"
   },
   {
-   "batch": "20261203-非标-1条-1834.json",
-   "status": "校验没通过",
-   "start": "12-03 19:06:47",
-   "error": "[脚本1] 第10个镜头是产品段，至少要 @ 一张真实参考图"
+   "batch": "20261203-智能营销-1条-1722.json",
+   "status": "出错",
+   "start": "12-04 10:34:24",
+   "error": "未知错误：点顶部「一键修复」；还不行把这一批的 问题.txt 发给 Claude"
   },
   {
    "batch": "20261203-智能客服-1条-1729.json",
@@ -65,11 +65,14 @@
  "problems": [
   {
    "file": "20261203-智能营销-1条-1722.json.问题.txt",
-   "at": "12-03 19:07",
-   "first": "[脚本1] 第14个镜头 until_line 必须递增且 ≤ 字幕行数 26",
-   "last": "[脚本1] 第14个镜头 until_line 必须递增且 ≤ 字幕行数 26",
-   "where": [],
-   "detail": "[脚本1] 第14个镜头 until_line 必须递增且 ≤ 字幕行数 26"
+   "at": "12-04 10:47",
+   "first": "未知错误：点顶部「一键修复」；还不行把这一批的 问题.txt 发给 Claude",
+   "last": "File \"/usr/local/lib/python3.11/ssl.py\", line",
+   "where": [
+    "File \"/usr/local/lib/python3.11/ssl.py\", line 517, in wrap_socket",
+    "File \"/usr/local/lib/python3.11/ssl.py\", line"
+   ],
+   "detail": "未知错误：点顶部「一键修复」；还不行把这一批的 问题.txt 发给 Claude\nTraceback (most recent call last):\nFile \"/usr/local/lib/python3.11/urllib/request.py\", line 1361, in do_open\nh.request(req.get_method(), req.selector, req.data, headers,\nFile \"/usr/local/lib/python3.11/http/client.py\", line 1351, in request\nself._send_request(method, url, body, headers, encode_chunked)\nFile \"/usr/local/lib/python3.11/http/client.py\", line 1397, in _send_request\nself.endheaders(body, encode_chunked=encode_chunked)\nFile \"/usr/local/lib/python3.11/http/client.py\", line 1346, in endheaders\nself._send_output(message_body, encode_chunked=encode_chunked)\nFile \"/usr/local/lib/python3.11/http/client.py\", line 1106, in _send_output\nself.send(msg)\nFile \"/usr/local/lib/python3.11/http/client.py\", line 1044, in send\nself.connect()\nFile \"/usr/local/lib/python3.11/http/client.py\", line 1523, in connect\nself.sock = self._context.wrap_socket(self.sock,\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/usr/local/lib/python3.11/ssl.py\", line 517, in wrap_socket\nreturn self.sslsocket_class._create(\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/usr/local/lib/python3.11/ssl.py\", line"
   },
   {
    "file": "20261203-非标-1条-1834.json.问题.txt",
@@ -88,5 +91,5 @@
    "detail": "[脚本1] 镜头太少：按现在的配音时长，只有 3 个镜头段会被拆成 3 段生成（灵启额度 ×3）。把镜头写到 6–9 个（一个痛点 2 镜、产品 2–3 镜、结果 2 镜），大约每 5–8 秒一个镜头，让每一段都在 30 秒以内自然断开"
   }
  ],
- "reported_at": "2026-12-04 10:47:34"
+ "reported_at": "2026-12-04 10:48:30"
 }
