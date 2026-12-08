@@ -5,18 +5,19 @@
  "version": "1907ffc9",
  "update_available": false,
  "update_error": "",
- "update_checked_at": 1796723641.916443,
+ "update_checked_at": 1796723771.2161748,
  "web_ok": true,
  "lingqi_logged_in": true,
  "selftest_ok": null,
- "disk_free_gb": 205.4,
- "doing": [],
+ "disk_free_gb": 205.3,
+ "doing": [
+  "20261208-智能客服-1条-1743.json（脚本1 完成）"
+ ],
  "recent": [
   {
    "batch": "20261208-智能客服-1条-1743.json",
-   "status": "出错",
-   "start": "12-08 17:43:42",
-   "error": "未知错误：点顶部「一键修复」；还不行把这一批的 问题.txt 发给 Claude"
+   "status": "运行中",
+   "start": "12-08 17:56:31"
   },
   {
    "batch": "20261208-智能客服-1条-1645.json",
@@ -63,7 +64,7 @@
  ],
  "problems": [
   {
-   "file": "20261208-智能客服-1条-1743.json.问题.txt",
+   "file": "20261208-智能客服-1条-1743.json.问题-已重试.txt",
    "at": "12-08 17:48",
    "first": "未知错误：点顶部「一键修复」；还不行把这一批的 问题.txt 发给 Claude",
    "last": "rbflow.lingqi.LingqiError: 查询任务失败：{\"error\": \"Acceptable representations: [application/json, application/yaml].\", \"errorCode\": \"05a8459369d6466faf72f79490845866\", \"httpStatus\": 406, \"data\": null, \"exData\": null, \"message\": \"系统异常，请刷新后重试\", \"code\": 9999, \"success\": false, \"serviceTime\": 1796723339617}",
@@ -96,5 +97,5 @@
    "detail": "未知错误：点顶部「一键修复」；还不行把这一批的 问题.txt 发给 Claude\nTraceback (most recent call last):\nFile \"/data/app-repo/rbflow/__main__.py\", line 96, in process\nrun.run()\nFile \"/data/app-repo/rbflow/pipeline.py\", line 198, in run\nself.lq.check_login()\nFile \"/data/app-repo/rbflow/lingqi.py\", line 249, in check_login\nreturn self._raw_check()  # 云端没有 Safari，登录过期由管理员在 /lingqi-login 处理\n^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi.py\", line 179, in _raw_check\nresp = self._svc.call(\"/check_login\", {}, timeout=30)\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi_service.py\", line 27, in call\nreturn self._call_once(path, data, timeout, binary)\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi_service.py\", line 48, in _call_once\nraise RuntimeError(\"灵启服务：\" + redact(reason)) from None\nRuntimeError: 灵启服务：灵启页面尚未就绪，请打开灵启登录页"
   }
  ],
- "reported_at": "2026-12-08 17:54:57"
+ "reported_at": "2026-12-08 17:57:05"
 }
