@@ -4,20 +4,19 @@
  "enabled": true,
  "version": "d570f02d",
  "update_available": false,
- "update_error": "",
- "update_checked_at": 1797244188.7663877,
+ "update_error": "连不上 GitHub（网络问题），稍后会自动再试",
+ "update_checked_at": 1797244861.9230874,
  "web_ok": true,
- "lingqi_logged_in": true,
+ "lingqi_logged_in": false,
  "selftest_ok": true,
  "disk_free_gb": 184.3,
- "doing": [
-  "20261214-智能营销-1条-1825.json（脚本1 生成中 1分钟[灵启生成中/生成中/生成中]）"
- ],
+ "doing": [],
  "recent": [
   {
    "batch": "20261214-智能营销-1条-1825.json",
-   "status": "运行中",
-   "start": "12-14 18:26:41"
+   "status": "出错",
+   "start": "12-14 18:39:30",
+   "error": "等待超时：等一会儿自动重试"
   },
   {
    "batch": "20261214-智能客服-1条-1734-脚本1-重做1.json",
@@ -64,6 +63,17 @@
  ],
  "problems": [
   {
+   "file": "20261214-智能营销-1条-1825.json.问题.txt",
+   "at": "12-14 18:41",
+   "first": "等待超时：等一会儿自动重试",
+   "last": "RuntimeError: 灵启服务连接失败：TimeoutError",
+   "where": [
+    "File \"/data/app-repo/rbflow/lingqi_service.py\", line 32, in call",
+    "File \"/data/app-repo/rbflow/lingqi_service.py\", line 53, in _call_once"
+   ],
+   "detail": "等待超时：等一会儿自动重试\nTraceback (most recent call last):\nFile \"/data/app-repo/rbflow/__main__.py\", line 96, in process\nrun.run()\nFile \"/data/app-repo/rbflow/pipeline.py\", line 198, in run\nself.lq.check_login()\nFile \"/data/app-repo/rbflow/lingqi.py\", line 249, in check_login\nreturn self._raw_check()  # 云端没有 Safari，登录过期由管理员在 /lingqi-login 处理\n^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi.py\", line 179, in _raw_check\nresp = self._svc.call(\"/check_login\", {}, timeout=30)\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi_service.py\", line 32, in call\nreturn self._call_once(path, data, timeout, binary)\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi_service.py\", line 53, in _call_once\nraise RuntimeError(message) from None\nRuntimeError: 灵启服务连接失败：TimeoutError"
+  },
+  {
    "file": "20261214-智能营销-1条-1214.json.问题-已重试.txt",
    "at": "12-14 12:16",
    "first": "未知错误：点顶部「一键修复」；还不行把这一批的 问题.txt 发给 Claude",
@@ -81,18 +91,7 @@
    "last": "已手动终止。想继续时点「重试这批」，已完成的步骤不会重做。",
    "where": [],
    "detail": "已手动终止。想继续时点「重试这批」，已完成的步骤不会重做。"
-  },
-  {
-   "file": "20261208-智能客服-1条-1743.json.问题-已重试.txt",
-   "at": "12-08 17:48",
-   "first": "未知错误：点顶部「一键修复」；还不行把这一批的 问题.txt 发给 Claude",
-   "last": "rbflow.lingqi.LingqiError: 查询任务失败：{\"error\": \"Acceptable representations: [application/json, application/yaml].\", \"errorCode\": \"05a8459369d6466faf72f79490845866\", \"httpStatus\": 406, \"data\": null, \"exData\": null, \"message\": \"系统异常，请刷新后重试\", \"code\": 9999, \"success\": false, \"serviceTime\": 1796723339617}",
-   "where": [
-    "File \"/data/app-repo/rbflow/pipeline.py\", line 488, in poll_all",
-    "File \"/data/app-repo/rbflow/lingqi.py\", line 358, in tasks"
-   ],
-   "detail": "未知错误：点顶部「一键修复」；还不行把这一批的 问题.txt 发给 Claude\nTraceback (most recent call last):\nFile \"/data/app-repo/rbflow/__main__.py\", line 96, in process\nrun.run()\nFile \"/data/app-repo/rbflow/pipeline.py\", line 216, in run\nself.poll_all()\nFile \"/data/app-repo/rbflow/pipeline.py\", line 488, in poll_all\ntasks = self.lq.tasks(50)\n^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi.py\", line 358, in tasks\nraise LingqiError(\"查询任务失败：\" + json.dumps(resp, ensure_ascii=False)[:300])\nrbflow.lingqi.LingqiError: 查询任务失败：{\"error\": \"Acceptable representations: [application/json, application/yaml].\", \"errorCode\": \"05a8459369d6466faf72f79490845866\", \"httpStatus\": 406, \"data\": null, \"exData\": null, \"message\": \"系统异常，请刷新后重试\", \"code\": 9999, \"success\": false, \"serviceTime\": 1796723339617}"
   }
  ],
- "reported_at": "2026-12-14 18:30:13"
+ "reported_at": "2026-12-14 18:43:10"
 }
