@@ -2,22 +2,21 @@
  "id": "2cba6a54",
  "name": "lemon",
  "enabled": true,
- "version": "1907ffc9",
- "update_available": true,
+ "version": "d570f02d",
+ "update_available": false,
  "update_error": "",
- "update_checked_at": 1797241324.902869,
+ "update_checked_at": 1797241519.5745442,
  "web_ok": true,
- "lingqi_logged_in": true,
+ "lingqi_logged_in": false,
  "selftest_ok": null,
- "disk_free_gb": 185.1,
- "doing": [
-  "20261214-智能客服-1条-1734.json（脚本1 完成）"
- ],
+ "disk_free_gb": 184.8,
+ "doing": [],
  "recent": [
   {
    "batch": "20261214-智能客服-1条-1734.json",
-   "status": "运行中",
-   "start": "12-14 17:36:22"
+   "status": "完成",
+   "start": "12-14 17:36:22",
+   "end": "17:45:10"
   },
   {
    "batch": "20261214-智能客服-1条-1613.json",
@@ -94,5 +93,5 @@
    "detail": "未知错误：点顶部「一键修复」；还不行把这一批的 问题.txt 发给 Claude\nTraceback (most recent call last):\nFile \"/data/app-repo/rbflow/__main__.py\", line 96, in process\nrun.run()\nFile \"/data/app-repo/rbflow/pipeline.py\", line 216, in run\nself.poll_all()\nFile \"/data/app-repo/rbflow/pipeline.py\", line 488, in poll_all\ntasks = self.lq.tasks(50)\n^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi.py\", line 358, in tasks\nraise LingqiError(\"查询任务失败：\" + json.dumps(resp, ensure_ascii=False)[:300])\nrbflow.lingqi.LingqiError: 查询任务失败：{\"error\": \"Acceptable representations: [application/json, application/yaml].\", \"errorCode\": \"05a8459369d6466faf72f79490845866\", \"httpStatus\": 406, \"data\": null, \"exData\": null, \"message\": \"系统异常，请刷新后重试\", \"code\": 9999, \"success\": false, \"serviceTime\": 1796723339617}"
   }
  ],
- "reported_at": "2026-12-14 17:44:57"
+ "reported_at": "2026-12-14 17:45:40"
 }
