@@ -5,7 +5,7 @@
  "version": "d570f02d",
  "update_available": false,
  "update_error": "",
- "update_checked_at": 1797246655.982485,
+ "update_checked_at": 1797246785.1930122,
  "web_ok": true,
  "lingqi_logged_in": true,
  "selftest_ok": true,
@@ -93,5 +93,5 @@
    "detail": "已手动终止。想继续时点「重试这批」，已完成的步骤不会重做。"
   }
  ],
- "reported_at": "2026-12-14 19:11:10"
+ "reported_at": "2026-12-14 19:13:21"
 }
