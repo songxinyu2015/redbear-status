@@ -4,14 +4,14 @@
  "enabled": true,
  "version": "1907ffc9",
  "update_available": true,
- "update_error": "连不上 GitHub（网络问题），稍后会自动再试",
- "update_checked_at": 1797241062.6822057,
+ "update_error": "",
+ "update_checked_at": 1797241201.9113648,
  "web_ok": true,
  "lingqi_logged_in": true,
  "selftest_ok": null,
  "disk_free_gb": 185.3,
  "doing": [
-  "20261214-智能客服-1条-1734.json（脚本1 生成中 1分钟[灵启生成中/生成中]）"
+  "20261214-智能客服-1条-1734.json（脚本1 生成中 2分钟[灵启生成中/生成中]）"
  ],
  "recent": [
   {
@@ -94,5 +94,5 @@
    "detail": "未知错误：点顶部「一键修复」；还不行把这一批的 问题.txt 发给 Claude\nTraceback (most recent call last):\nFile \"/data/app-repo/rbflow/__main__.py\", line 96, in process\nrun.run()\nFile \"/data/app-repo/rbflow/pipeline.py\", line 216, in run\nself.poll_all()\nFile \"/data/app-repo/rbflow/pipeline.py\", line 488, in poll_all\ntasks = self.lq.tasks(50)\n^^^^^^^^^^^^^^^^^\nFile \"/data/app-repo/rbflow/lingqi.py\", line 358, in tasks\nraise LingqiError(\"查询任务失败：\" + json.dumps(resp, ensure_ascii=False)[:300])\nrbflow.lingqi.LingqiError: 查询任务失败：{\"error\": \"Acceptable representations: [application/json, application/yaml].\", \"errorCode\": \"05a8459369d6466faf72f79490845866\", \"httpStatus\": 406, \"data\": null, \"exData\": null, \"message\": \"系统异常，请刷新后重试\", \"code\": 9999, \"success\": false, \"serviceTime\": 1796723339617}"
   }
  ],
- "reported_at": "2026-12-14 17:39:30"
+ "reported_at": "2026-12-14 17:40:35"
 }
