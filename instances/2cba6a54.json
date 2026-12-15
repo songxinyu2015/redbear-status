@@ -5,13 +5,20 @@
  "version": "d570f02d",
  "update_available": false,
  "update_error": "",
- "update_checked_at": 1797333752.644103,
+ "update_checked_at": 1797333882.7590353,
  "web_ok": true,
  "lingqi_logged_in": true,
  "selftest_ok": true,
  "disk_free_gb": 181.1,
- "doing": [],
+ "doing": [
+  "20261215-智能营销-1条-1916.json（脚本1 待开始）"
+ ],
  "recent": [
+  {
+   "batch": "20261215-智能营销-1条-1916.json",
+   "status": "运行中",
+   "start": "12-15 19:25:02"
+  },
   {
    "batch": "20261214-智能营销-1条-1825.json",
    "status": "完成",
@@ -53,12 +60,6 @@
    "status": "完成",
    "start": "12-11 16:09:01",
    "end": "16:17:33"
-  },
-  {
-   "batch": "20261211-智能客服-1条-1556.json",
-   "status": "完成",
-   "start": "12-11 16:00:32",
-   "end": "16:08:59"
   }
  ],
  "problems": [
@@ -93,5 +94,5 @@
    "detail": "已手动终止。想继续时点「重试这批」，已完成的步骤不会重做。"
   }
  ],
- "reported_at": "2026-12-15 19:23:37"
+ "reported_at": "2026-12-15 19:25:48"
 }
