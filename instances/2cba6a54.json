@@ -5,11 +5,11 @@
  "version": "d570f02d",
  "update_available": false,
  "update_error": "",
- "update_checked_at": 1797333487.3204331,
+ "update_checked_at": 1797333619.211321,
  "web_ok": true,
  "lingqi_logged_in": true,
  "selftest_ok": true,
- "disk_free_gb": 181.4,
+ "disk_free_gb": 181.2,
  "doing": [],
  "recent": [
   {
@@ -93,5 +93,5 @@
    "detail": "已手动终止。想继续时点「重试这批」，已完成的步骤不会重做。"
   }
  ],
- "reported_at": "2026-12-15 19:20:15"
+ "reported_at": "2026-12-15 19:21:24"
 }
