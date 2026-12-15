@@ -9,9 +9,9 @@
  "web_ok": true,
  "lingqi_logged_in": true,
  "selftest_ok": true,
- "disk_free_gb": 181.1,
+ "disk_free_gb": 181.5,
  "doing": [
-  "20261215-智能营销-1条-1916.json（脚本1 待开始）"
+  "20261215-智能营销-1条-1916.json（脚本1 生成中 0分钟[灵启生成中]）"
  ],
  "recent": [
   {
@@ -94,5 +94,5 @@
    "detail": "已手动终止。想继续时点「重试这批」，已完成的步骤不会重做。"
   }
  ],
- "reported_at": "2026-12-15 19:25:48"
+ "reported_at": "2026-12-15 19:26:52"
 }
